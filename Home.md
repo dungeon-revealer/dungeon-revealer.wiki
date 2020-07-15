@@ -1,11 +1,3 @@
-- [Install](https://github.com/dungeon-revealer/dungeon-revealer/wiki/Install)
-- [Getting Started](https://github.com/dungeon-revealer/dungeon-revealer/wiki/Getting-Started)
-- [Tokens](https://github.com/dungeon-revealer/dungeon-revealer/wiki/Tokens)
-- [Notes](https://github.com/dungeon-revealer/dungeon-revealer/wiki/Notes)
-- [Dice Macros](https://github.com/dungeon-revealer/dungeon-revealer/wiki/Dice-Macros)
-- [Hosting](https://github.com/dungeon-revealer/dungeon-revealer/wiki/Hosting)
-- [Community Showcase](https://github.com/dungeon-revealer/dungeon-revealer/wiki/Community-Showcase)
-
 dungeon-revealer is a web app for tabletop gaming to allow the game master to reveal areas of the game map to players. Join the [discord server](https://discord.gg/dS5khqk).
 
 ## What the DM Sees
