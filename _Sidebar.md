@@ -1,4 +1,4 @@
-## [Home](https://github.com/dungeon-revealer/dungeon-revealer/wiki/Install)
+## [Home](https://github.com/dungeon-revealer/dungeon-revealer/wiki)
 ## Setting up 
 ### [Install](https://github.com/dungeon-revealer/dungeon-revealer/wiki/Install)
 ### [Hosting](https://github.com/dungeon-revealer/dungeon-revealer/wiki/Hosting)
